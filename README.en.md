@@ -3,7 +3,7 @@
 Your NanoVNA-H4 is running the **Chinese edition of DipStick** (DT-1.16-zh).
 Chinese help: [README.md](README.md)
 
-This page is the English version of the on-device help. The full manual up to
+The device's help page only shows a QR code and link to this repository (the ? beside every title opens it). The full manual up to
 date is the [DipStick User Manual (PDF)](https://github.com/HamRadioDude/NanoVNA-DipStick/blob/main/doc/DipStick-User-Manual.pdf).
 
 ---
